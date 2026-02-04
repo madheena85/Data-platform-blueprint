@@ -1,5 +1,4 @@
 # Data-platform-blueprint
-A cloud end-to-end data architecture flow diagram and explanation
 
 End to End Cloud Agnostic Data Architecture  
 
